@@ -1,0 +1,10 @@
+[project]
+name = "strands-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "ag-ui-strands>=1.0.4",
+    "fastapi>=0.165.0",
+    "strands-agents[openai]>=1.65.0",
+    "uvicorn>=0.54.0",
+]

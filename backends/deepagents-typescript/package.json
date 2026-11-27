@@ -1,0 +1,19 @@
+{
+  "name": "deepagents-typescript-agent",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "npx @langchain/langgraph-cli dev --port 8123 --no-browser"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@copilotkit/sdk-js": "^1.90.0",
+    "@langchain/core": "^1.5.0",
+    "@langchain/langgraph": "^1.7.5",
+    "@langchain/openai": "^1.8.5",
+    "deepagents": "^1.17.0",
+    "langchain": "^1.6.7",
+    "zod": "^3.25.76"
+  }
+}

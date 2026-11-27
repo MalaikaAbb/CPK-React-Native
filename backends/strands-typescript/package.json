@@ -1,0 +1,25 @@
+{
+  "name": "strands-typescript-agent",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "tsx main.ts"
+  },
+  "keywords": [],
+  "type": "module",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@ag-ui/aws-strands": "^1.0.2",
+    "@ag-ui/client": "^1.0.5",
+    "@copilotkit/runtime": "^1.89.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@strands-agents/sdk": "^1.26.0",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  }
+}

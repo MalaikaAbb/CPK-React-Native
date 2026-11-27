@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+.expo/
+*.log
+.DS_Store
+
+# React Native / native builds
+MyCopilotApp/android/.gradle/
+MyCopilotApp/android/app/build/
+MyCopilotApp/android/build/
+MyCopilotApp/android/.cxx/
+MyCopilotApp/android/app/.cxx/
+MyCopilotApp/android/local.properties
+MyCopilotApp/ios/Pods/
+MyCopilotApp/ios/build/
+*.xcuserstate
+xcuserdata/
+*.keystore
+!debug.keystore
+
+# Mastra build output
+.mastra/
+
+# .NET
+bin/
+obj/
+
+# Local databases / temp
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+tmp/

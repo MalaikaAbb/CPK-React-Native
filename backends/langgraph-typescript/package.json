@@ -1,0 +1,21 @@
+{
+  "name": "langgraph-typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx @langchain/langgraph-cli dev --port 8123 --no-browser"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "private": true,
+  "dependencies": {
+    "@copilotkit/sdk-js": "^1.90.0",
+    "@langchain/core": "^1.4.2",
+    "@langchain/langgraph": "^1.7.5",
+    "@langchain/openai": "^1.8.4",
+    "langchain": "^1.6.7",
+    "zod": "^3.25.76"
+  }
+}

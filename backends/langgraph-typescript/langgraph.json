@@ -1,0 +1,14 @@
+{
+  "node_version": "20",
+  "dependencies": ["."],
+  "graphs": {
+    "sample_agent": "./src/agent.ts:graph",
+    "tool_rendering_agent": "./src/agent.ts:toolRenderingGraph",
+    "custom_graph": "./src/custom-graph.ts:graph",
+    "custom_shared_state_graph": "./src/custom-graph.ts:sharedStateGraph",
+    "custom_readonly_graph": "./src/custom-graph.ts:readonlyGraph",
+    "interrupt_agent": "./src/interrupt-agent.ts:graph",
+    "app_context_graph": "./src/app-context-graph.ts:graph"
+  },
+  "env": ".env"
+}

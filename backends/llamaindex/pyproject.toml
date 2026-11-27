@@ -1,0 +1,11 @@
+[project]
+name = "llamaindex-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165.0",
+    "llama-index>=0.14.26",
+    "llama-index-llms-openai-like>=0.9.0",
+    "llama-index-protocols-ag-ui>=0.7.0",
+    "uvicorn>=0.54.0",
+]

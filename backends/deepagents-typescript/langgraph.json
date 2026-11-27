@@ -1,0 +1,12 @@
+{
+    "node_version": "20",
+    "dependencies": ["."],
+    "package_manager": "npm",
+    "graphs": {
+        "sample_agent": "./agent.ts:agent",
+        "tool_rendering_agent": "./agent.ts:toolRenderingAgent",
+        "shared_state_agent": "./agent.ts:sharedStateAgent",
+        "streaming_agent": "./agent.ts:streamingAgent"
+    },
+    "env": ".env"
+}

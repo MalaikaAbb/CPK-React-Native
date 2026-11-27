@@ -1,0 +1,39 @@
+{
+  "name": "copilotkit-rn-backends",
+  "private": true,
+  "type": "module",
+  "description": "Shared Copilot Runtime deps for the Python agent folders (each folder's runtime.ts resolves from here).",
+  "scripts": {
+    "runtime:strands": "tsx strands/runtime.ts",
+    "runtime:claude-sdk-python": "tsx claude-sdk-python/runtime.ts",
+    "runtime:pydantic-ai": "tsx pydantic-ai/runtime.ts",
+    "runtime:ag2": "tsx ag2/runtime.ts",
+    "runtime:openai-agents-python": "tsx openai-agents-python/runtime.ts",
+    "runtime:langgraph-python": "tsx langgraph-python/runtime.ts",
+    "runtime:langgraph-typescript": "tsx langgraph-typescript/runtime.ts",
+    "runtime:deepagents": "tsx deepagents/runtime.ts",
+    "runtime:google-adk": "tsx google-adk/runtime.ts",
+    "runtime:claude-sdk-typescript": "tsx claude-sdk-typescript/runtime.ts",
+    "runtime:ms-agent-harness-dotnet": "tsx ms-agent-harness-dotnet/runtime.ts",
+    "runtime:agno": "tsx agno/runtime.ts",
+    "runtime:llamaindex": "tsx llamaindex/runtime.ts",
+    "runtime:google-antigravity": "tsx google-antigravity/runtime.ts",
+    "runtime:ms-agent-python": "tsx ms-agent-python/runtime.ts",
+    "runtime:built-in-agent": "tsx built-in-agent/runtime.ts",
+    "runtime:strands-typescript": "tsx strands-typescript/runtime.ts",
+    "runtime:deepagents-typescript": "tsx deepagents-typescript/runtime.ts",
+    "runtime:ms-agent-dotnet": "tsx ms-agent-dotnet/runtime.ts"
+  },
+  "dependencies": {
+    "@ag-ui/agno": "^0.0.6",
+    "@ag-ui/client": "1.0.5",
+    "@ag-ui/llamaindex": "^0.3.0",
+    "@copilotkit/runtime": "^1.89.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

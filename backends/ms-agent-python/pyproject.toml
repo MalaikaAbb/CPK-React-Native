@@ -1,0 +1,11 @@
+[project]
+name = "ms-agent-python-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "agent-framework-ag-ui>=1.8.1",
+    "agent-framework-openai>=1.18.2",
+    "azure-identity>=1.27.0",
+    "python-dotenv>=1.2.4",
+    "uvicorn>=0.54.0",
+]
